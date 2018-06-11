@@ -1,6 +1,5 @@
 # Project Roadmap 🍔
 ---
 ### High-Priority
-* Create burger export system.
-* Quit adding random garbage
-* Make it actually work.
+* Quit adding random garbage. <!--Ok U rite-->
+* Make it snap better.
